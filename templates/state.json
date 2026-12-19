@@ -1,0 +1,14 @@
+{
+  "book": {
+    "title": "",
+    "genre": "",
+    "target_words": 0,
+    "current_chapter": 0,
+    "status": "连载中"
+  },
+  "current_location": "",
+  "story_date": "",
+  "open_threads": [],
+  "pending_checks": [],
+  "last_updated": ""
+}
